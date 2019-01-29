@@ -26,4 +26,4 @@ In this project, we would like to have a finer grain of performance monitoring a
 ## Improve generator flexibility
 
 
-[mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points} \times N_t}{10^6 \times t}
+[mlups]:http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points} \times N_t}{10^6 \times t}
