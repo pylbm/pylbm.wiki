@@ -8,9 +8,9 @@ If you want to pursue an idea listed here, you should contact us on our mailing 
 
 ## Complex geometries
 
-In pylbm, the computational domain can be created with intersections and unions of simple geometries such as a circle, a triangle, a parallelogram, ... (see [geometry examples](https://pylbm.readthedocs.io/en/latest/learning_geometry.html)). But, if we want to use pylbm for more realistic physic configurations, we need to be able to manage complex geometries provide by CAD software.
+In pylbm, the computational domain can be created with intersections and unions of simple geometries such as a circle, a triangle, a parallelogram, ... (see [geometry examples](https://pylbm.readthedocs.io/en/latest/learning_geometry.html)). But, if we want to use pylbm for more realistic physical configurations, we need to be able to manage complex geometries provide by CAD software.
 
-In this project, we would like to improve pylbm geometries with the possibility to read various output CAD format (STL, OBJ, ...), construct the computational domain accordingly with the right labels for the boundary conditions and compute the distance between the lattice points and the boundary of the object for a given velocity.
+In this project, we would like to improve pylbm geometries with the possibility to import various output CAD format (STL, OBJ, ...), construct the computational domain accordingly with the right labels for the boundary conditions and compute the distance between the lattice points and the boundary of the object for a given velocity.
 
 ## Performance monitoring
 
