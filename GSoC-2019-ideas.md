@@ -16,6 +16,7 @@ In this project, we would like to improve pylbm geometries with the possibility 
 
 When we develop a scientific computing package to solve complex problems, we want to know if we do it well and if we use all the computing resources that we have. For lattice Boltzmann methods, people usually use criteria called MLUPS (Million Lattice Updates Per Second). This criteria highly depends on how many velocities are used for the lattice Boltzmann scheme. The formula is
 
+![mlups]
 
 Assuming we have a grid with one million points and with 9 velocities, we will not have the same MLUPS if we have the same grid with 19 velocities because we only take into account the discretized points without the velocities.
 
@@ -25,3 +26,4 @@ In this project, we would like to have a finer grain of performance monitoring a
 ## Improve generator flexibility
 
 
+[mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points} \times N_t}{10^6 \times t}
