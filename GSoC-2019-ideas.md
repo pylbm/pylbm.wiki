@@ -42,7 +42,7 @@ In this project, we would like to have a finer grain of performance monitoring a
 
 ### Difficulty
 
-Medium
+Medium-Hard
 
 ### Required Knowledge
 
@@ -63,7 +63,7 @@ In this task, we want to improve the way to describe how the generate the final 
 
 ### Difficulty
 
-Hard
+Medium-Hard
 
 ### Required Knowledge
 
