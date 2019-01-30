@@ -24,7 +24,7 @@ Python, geometry, CAD
 
 ### Mentor
 
-- https://github.com/gouarin
+- [@gouarin][gouarin]
 
 ## Performance monitoring
 
@@ -50,7 +50,7 @@ Python, code optimization, computer architecture
 
 ### Mentor
 
-- https://github.com/gouarin
+- [@gouarin][gouarin]
 
 
 ## Improve generator flexibility
@@ -71,8 +71,9 @@ Python, code generator, MPI
 
 ### Mentor
 
-- https://github.com/gouarin
+- [@gouarin][gouarin]
 
+[gouarin]: https://github.com/gouarin
 [mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points}\\;\times\\;N_t}{10^6\\;\times\\;t}
 [np]: http://chart.apis.google.com/chart?cht=tx&chl=N_{points}
 [nt]: http://chart.apis.google.com/chart?cht=tx&chl=N_t
