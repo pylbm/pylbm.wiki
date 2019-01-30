@@ -4,6 +4,27 @@ This is the list of ideas for students wishing to apply for Google Summer of Cod
 
 If you want to pursue an idea listed here, you should contact us on our [mailing list](https://groups.google.com/group/pylbm) and discuss it.
 
+# Submitting Your Own Idea
+
+You can apply with something completely different if you like. The best project for you is one you are interested in, and are knowledgeable about. That way, you will be the most successful in your project and have the most fun doing it, while we will be the most confident in your commitment and your ability to complete it.
+
+If you do want to suggest your own idea, please [discuss it][ml] with us first, so we can determine if it is already been implemented, if it is enough work to constitute a summer's worth of coding, if it is not too much work, and if it is within the scope of our project.
+
+Please use the below Idea Template to Mention Ideas:
+### Title
+
+### Idea
+
+(Specify your idea with proper explanation)
+
+### Difficulty
+
+(Hard, Medium or Easy)
+
+### Required Knowledge
+
+(Any prerequisite knowledge or approach needed)
+
 # Ideas
 
 ## Complex geometries
@@ -74,6 +95,7 @@ Python, code generator, MPI
 - [@gouarin][gouarin]
 
 [gouarin]: https://github.com/gouarin
+[ml]: https://groups.google.com/group/pylbm
 [mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points}\\;\times\\;N_t}{10^6\\;\times\\;t}
 [np]: http://chart.apis.google.com/chart?cht=tx&chl=N_{points}
 [nt]: http://chart.apis.google.com/chart?cht=tx&chl=N_t
