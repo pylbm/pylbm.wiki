@@ -1,6 +1,3 @@
-GSoC 2018 Application Template
-==============================
-
 This application template is highly inspired by the application template provided by SymPy.
 
 Be sure to read through the [[GSoC 2019 Student Instructions]] first!
