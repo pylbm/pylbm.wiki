@@ -55,9 +55,23 @@ Python, code optimization, computer architecture
 
 ## Improve generator flexibility
 
+### Idea
+
 In pylbm, a developer can describe the compute kernels with respect to the defined lattice Boltzmann scheme. The code is generated thanks to the code generator provided by SymPy (https://docs.sympy.org/latest/modules/utilities/codegen.html). The two main kernels are the stream kernel and the collision kernel. There exist various algorithms to perform the stream operator (Pull/Push algorithm, AA Pattern,...). For a parallelization point of view, the data exchange between the subdomains is not the same for each of this algorithm. Therefore, we need to have a flexible way to describe what is needed for each of them.
 
 In this task, we want to improve the way to describe how the generate the final numerical code, in which order the stream and collide operator are made. We can also have an algorithm where we want to use strang splitting for the steps stream, collide and source terms.
+
+### Difficulty
+
+Hard
+
+### Required Knowledge
+
+Python, code generator, MPI
+
+### Mentor
+
+- https://github.com/gouarin
 
 [mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points}\\;\times\\;N_t}{10^6\\;\times\\;t}
 [np]: http://chart.apis.google.com/chart?cht=tx&chl=N_{points}
