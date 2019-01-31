@@ -46,6 +46,7 @@ Python, geometry, CAD
 ### Mentor
 
 - [@gouarin][gouarin]
+- [@graille][graille]
 
 ## Performance monitoring
 
@@ -95,6 +96,7 @@ Python, code generator, MPI
 - [@gouarin][gouarin]
 
 [gouarin]: https://github.com/gouarin
+[graille]: https://github.com/bgraille
 [ml]: https://groups.google.com/group/pylbm
 [mlups]: http://chart.apis.google.com/chart?cht=tx&chl=MLUPS=\frac{N_{points}\\;\times\\;N_t}{10^6\\;\times\\;t}
 [np]: http://chart.apis.google.com/chart?cht=tx&chl=N_{points}
